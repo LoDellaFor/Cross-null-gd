@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://dv4o2s2fxcxsq"]
+
+[ext_resource type="Script" uid="uid://dni3sywxhf5rm" path="res://window_game.gd" id="1_raa1a"]
+
+[node name="WindowGame" type="Node" unique_id=1832752727]
+script = ExtResource("1_raa1a")
+
+[node name="Button1" type="Button" parent="." unique_id=638511612 groups=["window_game_button"]]
+offset_left = 496.2455
+offset_top = 216.0
+offset_right = 592.2455
+offset_bottom = 312.0
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button2" type="Button" parent="." unique_id=1912863386 groups=["window_game_button"]]
+offset_left = 608.2455
+offset_top = 216.0
+offset_right = 704.2455
+offset_bottom = 312.0
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button3" type="Button" parent="." unique_id=828319657 groups=["window_game_button"]]
+offset_left = 720.24536
+offset_top = 216.00003
+offset_right = 816.24536
+offset_bottom = 312.00003
+rotation = 0.00054620206
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button4" type="Button" parent="." unique_id=1545507248 groups=["window_game_button"]]
+offset_left = 496.24545
+offset_top = 328.00003
+offset_right = 592.2455
+offset_bottom = 424.0
+rotation = 0.002556869
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button5" type="Button" parent="." unique_id=682578136 groups=["window_game_button"]]
+offset_left = 608.2455
+offset_top = 328.00003
+offset_right = 704.2455
+offset_bottom = 424.0
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button6" type="Button" parent="." unique_id=1500672260 groups=["window_game_button"]]
+offset_left = 720.2455
+offset_top = 328.00003
+offset_right = 816.2455
+offset_bottom = 424.0
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button7" type="Button" parent="." unique_id=2069802457 groups=["window_game_button"]]
+offset_left = 496.2455
+offset_top = 440.0
+offset_right = 592.2455
+offset_bottom = 536.0
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button8" type="Button" parent="." unique_id=607955447 groups=["window_game_button"]]
+offset_left = 608.2455
+offset_top = 440.0
+offset_right = 704.2455
+offset_bottom = 536.0
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="Button9" type="Button" parent="." unique_id=408900690 groups=["window_game_button"]]
+offset_left = 720.2455
+offset_top = 440.0
+offset_right = 816.2455
+offset_bottom = 536.0
+metadata/_edit_group_ = true
+metadata/_edit_use_anchors_ = true
+
+[node name="ButtonReset" type="Button" parent="." unique_id=512142552]
+offset_left = 559.0
+offset_top = 569.0
+offset_right = 750.0
+offset_bottom = 618.0
+text = "Перезапустить"
+
+[node name="Label" type="Label" parent="." unique_id=243012964]
+offset_left = 495.0
+offset_top = 109.0
+offset_right = 818.0
+offset_bottom = 202.0
+theme_override_font_sizes/font_size = 38
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button1" to="." method="_on_button_pressed" binds= [1]]
+[connection signal="pressed" from="Button2" to="." method="_on_button_pressed" binds= [2]]
+[connection signal="pressed" from="Button3" to="." method="_on_button_pressed" binds= [3]]
+[connection signal="pressed" from="Button4" to="." method="_on_button_pressed" binds= [4]]
+[connection signal="pressed" from="Button5" to="." method="_on_button_pressed" binds= [5]]
+[connection signal="pressed" from="Button6" to="." method="_on_button_pressed" binds= [6]]
+[connection signal="pressed" from="Button7" to="." method="_on_button_pressed" binds= [7]]
+[connection signal="pressed" from="Button8" to="." method="_on_button_pressed" binds= [8]]
+[connection signal="pressed" from="Button9" to="." method="_on_button_pressed" binds= [9]]
+[connection signal="pressed" from="ButtonReset" to="." method="_on_button_reset_pressed"]
