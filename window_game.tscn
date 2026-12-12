@@ -10,6 +10,7 @@ offset_left = 496.2455
 offset_top = 216.0
 offset_right = 592.2455
 offset_bottom = 312.0
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -18,6 +19,7 @@ offset_left = 608.2455
 offset_top = 216.0
 offset_right = 704.2455
 offset_bottom = 312.0
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -27,6 +29,7 @@ offset_top = 216.00003
 offset_right = 816.24536
 offset_bottom = 312.00003
 rotation = 0.00054620206
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -36,6 +39,7 @@ offset_top = 328.00003
 offset_right = 592.2455
 offset_bottom = 424.0
 rotation = 0.002556869
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -44,6 +48,7 @@ offset_left = 608.2455
 offset_top = 328.00003
 offset_right = 704.2455
 offset_bottom = 424.0
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -52,6 +57,7 @@ offset_left = 720.2455
 offset_top = 328.00003
 offset_right = 816.2455
 offset_bottom = 424.0
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -60,6 +66,7 @@ offset_left = 496.2455
 offset_top = 440.0
 offset_right = 592.2455
 offset_bottom = 536.0
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -68,6 +75,7 @@ offset_left = 608.2455
 offset_top = 440.0
 offset_right = 704.2455
 offset_bottom = 536.0
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -76,6 +84,7 @@ offset_left = 720.2455
 offset_top = 440.0
 offset_right = 816.2455
 offset_bottom = 536.0
+disabled = true
 metadata/_edit_group_ = true
 metadata/_edit_use_anchors_ = true
 
@@ -92,8 +101,23 @@ offset_top = 109.0
 offset_right = 818.0
 offset_bottom = 202.0
 theme_override_font_sizes/font_size = 38
+text = "Выберите Сложность ->"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="PlayerX" type="Button" parent="." unique_id=1014317572 groups=["button_x_or_o"]]
+offset_left = 871.0
+offset_top = 254.0
+offset_right = 918.0
+offset_bottom = 301.0
+text = "X"
+
+[node name="PlayerO" type="Button" parent="." unique_id=1678755996 groups=["button_x_or_o"]]
+offset_left = 948.0
+offset_top = 254.0
+offset_right = 995.0
+offset_bottom = 301.0
+text = "O"
 
 [connection signal="pressed" from="Button1" to="." method="_on_button_pressed" binds= [1]]
 [connection signal="pressed" from="Button2" to="." method="_on_button_pressed" binds= [2]]
@@ -105,3 +129,5 @@ vertical_alignment = 1
 [connection signal="pressed" from="Button8" to="." method="_on_button_pressed" binds= [8]]
 [connection signal="pressed" from="Button9" to="." method="_on_button_pressed" binds= [9]]
 [connection signal="pressed" from="ButtonReset" to="." method="_on_button_reset_pressed"]
+[connection signal="pressed" from="PlayerX" to="." method="_on_player_pressed" binds= ["X"]]
+[connection signal="pressed" from="PlayerO" to="." method="_on_player_pressed" binds= ["O"]]
